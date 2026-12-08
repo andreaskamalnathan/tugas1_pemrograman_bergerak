@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bgLight"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:paddingTop="44dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/title_tambah_resep"
+            android:textColor="@color/textNavy"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/et_nama_resep"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:hint="@string/hint_nama_resep"
+            android:inputType="textCapWords"
+            android:textColor="@color/textNavy"
+            android:textColorHint="@color/textSlate"
+            android:textSize="15sp" />
+
+        <EditText
+            android:id="@+id/et_durasi_menit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="@string/hint_durasi_menit"
+            android:inputType="number"
+            android:textColor="@color/textNavy"
+            android:textColorHint="@color/textSlate"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="@string/label_kategori"
+            android:textColor="@color/textNavy"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rg_kategori"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rb_sarapan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="@string/kat_sarapan"
+                android:textColor="@color/textNavy" />
+
+            <RadioButton
+                android:id="@+id/rb_siang"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="@string/kat_siang"
+                android:textColor="@color/textNavy" />
+
+            <RadioButton
+                android:id="@+id/rb_malam"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="@string/kat_malam"
+                android:textColor="@color/textNavy" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/label_tag"
+            android:textColor="@color/textNavy"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:orientation="horizontal">
+
+            <CheckBox
+                android:id="@+id/cb_pedas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tag_pedas"
+                android:textColor="@color/textNavy" />
+
+            <CheckBox
+                android:id="@+id/cb_vegetarian"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="@string/tag_vegetarian"
+                android:textColor="@color/textNavy" />
+
+            <CheckBox
+                android:id="@+id/cb_cepat"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="@string/tag_cepat"
+                android:textColor="@color/textNavy" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tv_jam_rencana"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/label_jam_rencana"
+                android:textColor="@color/textNavy"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btn_pilih_jam"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_pilih_jam" />
+        </LinearLayout>
+
+        <Switch
+            android:id="@+id/sw_favorit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/switch_favorit"
+            android:textColor="@color/textNavy"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="@string/label_pilih_ikon"
+            android:textColor="@color/textNavy"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rg_ikon_resep"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rb_ikon_umum"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="@string/ikon_umum"
+                android:textColor="@color/textNavy" />
+
+            <RadioButton
+                android:id="@+id/rb_ikon_sarapan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ikon_sarapan"
+                android:textColor="@color/textNavy" />
+
+            <RadioButton
+                android:id="@+id/rb_ikon_favorit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ikon_favorit"
+                android:textColor="@color/textNavy" />
+        </RadioGroup>
+
+        <EditText
+            android:id="@+id/et_bahan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="top"
+            android:hint="@string/hint_bahan"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:textColor="@color/textNavy"
+            android:textColorHint="@color/textSlate"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/et_langkah"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="top"
+            android:hint="@string/hint_langkah"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:textColor="@color/textNavy"
+            android:textColorHint="@color/textSlate"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btn_simpan_resep"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="@string/btn_simpan_resep" />
+
+    </LinearLayout>
+</ScrollView>

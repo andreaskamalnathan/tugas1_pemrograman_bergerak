@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Resep Masakan</string>
+    <string name="title_daftar_resep">Daftar Resep</string>
+    <string name="fab_tambah_resep">Tambah Resep</string>
+
+    <string name="menu_tentang">Tentang</string>
+    <string name="menu_referensi">Referensi Masak</string>
+    <string name="dialog_tentang_judul">Tentang Resep Masakan</string>
+    <string name="dialog_tentang_pesan">Aplikasi katalog resep masakan harian (Activity, Intent, RecyclerView, Dialog, Menu &amp; Unit Test).</string>
+    <string name="ok">OK</string>
+    <string name="url_referensi_masak">https://cookpad.com/id</string>
+
+    <string name="pesan_resep_dipilih">Membuka %1$s</string>
+    <string name="pesan_resep_ditambahkan">Resep \"%1$s\" ditambahkan</string>
+    <string name="pesan_resep_dihapus">Resep \"%1$s\" dihapus</string>
+
+    <string name="title_tambah_resep">Tambah Resep Baru</string>
+    <string name="hint_nama_resep">Nama masakan (mis. Soto Ayam)</string>
+    <string name="hint_durasi_menit">Durasi masak (menit)</string>
+    <string name="hint_bahan">Daftar bahan</string>
+    <string name="hint_langkah">Langkah memasak</string>
+    <string name="label_kategori">Kategori Waktu Makan</string>
+    <string name="kat_sarapan">Sarapan</string>
+    <string name="kat_siang">Makan Siang</string>
+    <string name="kat_malam">Makan Malam</string>
+    <string name="label_tag">Tag Khusus</string>
+    <string name="tag_pedas">Pedas</string>
+    <string name="tag_vegetarian">Vegetarian</string>
+    <string name="tag_cepat">Cepat Saji</string>
+    <string name="switch_favorit">Tandai sebagai Favorit</string>
+    <string name="label_pilih_ikon">Pilih Ikon Resep</string>
+    <string name="ikon_umum">Hidangan Utama</string>
+    <string name="ikon_sarapan">Sarapan / Telur</string>
+    <string name="ikon_favorit">Favorit / Spesial</string>
+    <string name="label_jam_rencana">Jam Rencana Masak</string>
+    <string name="btn_pilih_jam">Pilih Jam</string>
+    <string name="btn_simpan_resep">Simpan Resep</string>
+    <string name="error_nama_kosong">Nama masakan wajib diisi</string>
+    <string name="error_durasi_kosong">Durasi masak wajib diisi</string>
+
+    <string name="title_detail_resep">Detail Resep</string>
+    <string name="btn_kembali">Kembali</string>
+    <string name="label_bahan">Bahan-Bahan</string>
+    <string name="label_langkah">Langkah Memasak</string>
+    <string name="btn_bagikan_resep">Bagikan Resep</string>
+    <string name="btn_cari_video">Cari Video Tutorial</string>
+    <string name="ctx_hapus_resep">Hapus Resep</string>
+    <string name="teks_bagikan_resep">Resep: %1$s (%2$s, %3$d menit)\n\nBahan:\n%4$s\n\nLangkah:\n%5$s</string>
+    <string name="tidak_ada_bahan">-</string>
+    <string name="tidak_ada_langkah">-</string>
+</resources>
